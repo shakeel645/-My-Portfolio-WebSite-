@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Shakeel - Portfolio</title>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="noopener noreferrer">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="assets/images/logo.jpeg" alt="shakeel" class="logo-img">
+            <h1>Shakeel</h1>
+        </div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#certifications">CERTIFICATIONS</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()" aria-label="toggleTheme">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="https://www.linkedin.com/in/shaik-shakeel-330873292/" target="_blank" class="social-icon linkedin" rel="noopener noreferrer" aria-label="linkedin profile">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="shaikshakeel7575@gmail.com" class="social-icon email" aria-label="Send Email" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/shakeel645" target="_blank" class="social-icon github" rel="noopener noreferrer" aria-label="GitHub profile">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://wa.me/7842520515" target="_blank" class="social-icon whatsapp" rel="noopener noreferrer" aria-label="whatsapp Chat">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <img src="assets/images/profile.jpeg" alt="shaik shakeel" class="profile-img">
+        <h1>Hey, I'm Shaik Shakeel</h1>
+        <h2><span class="typing-text" id="typingText"></span></h2>
+        <p>Full Stack Web Developer crafting scalable digital products.</p>
+        <a href="assets/Shaik Shakeel_resume[1].pdf" target="_blank" class="resume-btn" rel="noopener noreferrer" aria-label="View Resume">RESUME</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-header">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="title-underline"></div>
+            <p class="about-intro">Hi, I’m Shakeel, a results-driven Full Stack Web Developer with a strong focus on building scalable, high-performance, and user-centric web applications.</p>
+        </div>
+        <div class="about-content">
+            <div class="about-text animate-left">
+                <h3>About Me</h3>
+                <p>"I am a passionate and detail-oriented <strong>Full Stack Web Developer </strong>with strong expertise in designing, developing, and deploying modern, scalable <strong>web applications</strong>. I specialize in building responsive and user-centric solutions using modern <strong>Frontend</strong> and <strong>Backend Technologies</strong>. On the frontend, I work with <strong>HTML5, CSS3, JavaScript</strong>, and <strong>ReactJS</strong>, focusing on intuitive UI design, smooth user experiences, and cross-browser compatibility. On the backend, I develop secure and efficient applications using Node.js, Express.js, Flask, and RESTful APIs. I have hands-on experience with MySQL, MongoDB, and SQL, ensuring optimized queries, data integrity, and secure authentication mechanisms. I have worked on real-world projects including full-stack applications, dashboards, CRUD systems, and API-driven platforms, following clean code practices and MVC architecture. As a continuous learner, I am highly motivated and eager to contribute to a collaborative team environment while delivering impactful and high-quality digital solutions."</p> 
+            </div>
+            <div class="skills-container animate-right">
+                <h3>My Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                        <p>HTML</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                        <p>CSS</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                        <p>React</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                        <p>Python</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                        <p>Node.js</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+                        <p>GitHub</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                        <p>MySQL</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                        <p>MongoDB</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="SQL">
+                        <p>SQL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Experience Section -->
+    <section class="experience-section" id="experience">
+        <div class="experience-header">
+            <h2 class="section-title">Academic Experience</h2>
+        </div>
+        <div class="experience-carousel">
+            <div class="experience-container">
+                <!-- Slide 1 -->
+                <div class="experience-card active">
+                    <div class="experience-image">
+                        <img src="assets/images/academic1.jpeg" alt="SPSHS School">
+                    </div>
+                    <div class="experience-content" id="content-0">
+                        <h3></h3>
+                        <p class="degree"></p>
+                        <p class="description"></p>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn-small prev" onclick="changeSlide(-1)" aria-label="Previous Slide">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="carousel-btn-small next" onclick="changeSlide(1)" aria-label="Next Slide">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="assets/images/academic2.jpeg" alt="St. John College">
+                    </div>
+                    <div class="experience-content" id="content-1">
+                        <h3></h3>
+                        <p class="degree"></p>
+                        <p class="description"></p>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn-small prev" onclick="changeSlide(-1)" aria-label="Previous Slide">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="carousel-btn-small next" onclick="changeSlide(1)" aria-label="Next Slide">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="experience-card">
+                    <div class="experience-image">
+                        <img src="assets/images/academic3.jpeg" alt="Sree Potti Sree Ramulu Muncipal High School">
+                    </div>
+                    <div class="experience-content" id="content-2">
+                        <h3></h3>
+                        <p class="degree"></p>
+                        <p class="description"></p>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn-small prev" onclick="changeSlide(-1)" aria-label="Previous Slide">
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                            <button class="carousel-btn-small next" onclick="changeSlide(1)" aria-label="Next Slide">
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="projects-header">
+            <h2 class="section-title">PROJECTS</h2>
+            <div class="title-underline"></div>
+            <p class="projects-intro">I specialize in architecting scalable, performance-driven, and user-focused web applications using modern frontend frameworks and secure backend systems.</p>
+        </div>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/images/project1.png" alt="Face Recognition">
+                </div>
+                <div class="project-info">
+                    <h3>Food Delivery Website built using modern frontend technologies</h3>
+                    <p>I designed and developed a Food Delivery Website frontend using HTML5, CSS3, and JavaScript with a strong focus on clean UI and smooth user experience. The application allows users to browse food items and restaurants through a well-structured and visually appealing layout. Modern CSS techniques such as Flexbox, Grid, and responsive media queries are used to ensure the design works seamlessly across all devices. Interactive elements like hover effects, buttons, and food cards enhance user engagement and usability. Proper color combinations, typography, and spacing are applied to maintain a professional look. JavaScript is used to manage basic frontend interactions and dynamic content rendering. Overall, this project demonstrates my ability to build responsive, user-centric, and scalable frontend interfaces for real-world applications.</p>
+                    <a href="https://github.com/shakeel645/-food-Delivery-Website-" target="_blank" class="github-btn" rel="noopener noreferrer">GITHUB</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/images/project2.png" alt="Client Lead Management System">
+                </div>
+                <div class="project-info">
+                    <h3>Amazon Style Frontend Website Using HTML & CSS</h3>
+                    <p>I designed and developed an Amazon-inspired e-commerce website frontend using HTML5, CSS3, and JavaScript, focusing on building a clean and professional user interface. The project replicates real-world e-commerce design standards with well-structured navigation, product sections, and banners. Responsive layouts are implemented using Flexbox, Grid, and media queries to ensure seamless performance across all devices. Interactive elements such as hover effects and smooth transitions enhance the overall user experience. Special attention is given to proper alignment, spacing, typography, and color consistency. The layout is built in a scalable and maintainable manner without using any external UI frameworks. JavaScript is used to manage basic frontend interactions. Overall, this project demonstrates my ability to design responsive, user-centric, and production-style e-commerce interfaces.</p>
+                    <a href="https://github.com/shakeel645/Amazon-website" target="_blank" class="github-btn" rel="noopener noreferrer">GITHUB</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="assets/images/project3.png" alt="Virtual Canvas With ML">
+                </div>
+                <div class="project-info">
+                    <h3>3D Social Media Icons using pure HTML and CSS.</h3>
+                    <p>I designed and developed a 3D Social Media Icons UI component using pure HTML5 and CSS3.The project focuses on creating realistic depth using CSS transforms, skew, rotation, and layered shadows.Pseudo-elements (::before and ::after) are used to enhance the 3D structure of each icon.Smooth hover animations and transitions provide an engaging and interactive user experience.Brand-specific color transitions are applied dynamically on user interaction.The layout is built with a clean, scalable HTML structure without any CSS frameworks.This project demonstrates strong expertise in advanced CSS styling and animation techniques.It can be effectively used in portfolios, landing pages, and modern web interfaces.</p>
+                    <a href="https://github.com/shakeel645/3D-Social-Media-Icons-Using-HTML-CSS" target="_blank" class="github-btn" rel="noopener noreferrer">GITHUB</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section" id="certifications">
+        <div class="certifications-header">
+            <h2 class="section-title">CERTIFICATIONS</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="certifications-grid">
+            <!-- Certification 1 -->
+            <div class="certification-card">
+                <h3>The Complete Python Developer</h3>
+                <p>I earned <strong>"The Complete Python Developer"</strong> certificate from <strong>Udemy</strong>, a comprehensive program focused on building real-world <strong>Python skills</strong> from the ground up. The course covered <strong>core programming concepts</strong>, object-oriented design, working with <strong>APIs</strong>, <strong>web scraping</strong>, automation, and practical project development. Through hands-on exercises and end-to-end projects, I strengthened my ability to write clean, efficient, and maintainable code.This certification also enhanced my problem-solving mindset and strengthened my understanding of writing scalable, reusable, and optimized Python code. It demonstrates my readiness to contribute effectively to real-world projects and collaborate in professional development environments. This certification reflects my solid foundation in Python and my ability to apply it to solve practical problems across different domains.</p>
+                <a href="assets/images/cert-udemy.png" target="_blank" class="view-cert-btn" rel="noopener noreferrer" aria-label="View Python Certificate">VIEW CERTIFICATE</a>
+            </div>
+
+            <!-- Certification 2 -->
+            <div class="certification-card">
+                <h3>Front-end Web Developer MasterClass HTML CSS JavaScript</h3>
+                <p>I completed the <strong>“Front-End Web Developer MasterClass: HTML, CSS, JavaScript”</strong> certification on Udemy, where I developed a strong foundation in building responsive and interactive websites. The course covered semantic <strong> HTML</strong>, modern <strong>CSS</strong> techniques including layouts and styling best practices, and core JavaScript concepts for adding dynamic functionality. Through hands-on projects, I gained practical experience in structuring web pages, creating user-friendly interfaces, and implementing client-side logic. This certification demonstrates my ability to design and develop clean, responsive, and functional front-end applications.</p>
+                <a href="assets/images/cert-udemy1.png" target="_blank" class="view-cert-btn" rel="noopener noreferrer" aria-label="View html Certificate">VIEW CERTIFICATE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-header">
+            <h2 class="section-title">CONTACT</h2>
+            <div class="title-underline"></div>
+            <p class="contact-intro">"Have a question, collaboration idea, or project in mind? Fill out the form below, and I’ll respond promptly with the information you need."</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter Your Phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Enter Your Message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn" aria-label="Send message">
+                <i class="fas fa-paper-plane"></i>
+                SEND MESSAGE
+            </button>
+        </form>
+        <div class="divider-line"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/in/shaik-shakeel-330873292/" target="_blank" rel="noopener noreferrer" aria-label="linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/shakeel645" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:shaikshakeel7575@gmail.com" rel="noopener noreferrer" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/7842520515" target="_blank" rel="noopener noreferrer" aria-label="whatsapp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="footer-text">© 2026 Shaik Shakeel • All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
